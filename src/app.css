@@ -1,0 +1,99 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+@source '../*.html';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+
+    /* Navy tinta: teks & latar gelap */
+    --color-ink-950: #0b1424;
+    --color-ink-900: #111d33;
+    --color-ink-800: #1c2a45;
+    --color-ink-700: #2c3c5c;
+    --color-ink-500: #5b6b86;
+    --color-ink-300: #a9b4c7;
+    --color-ink-100: #e6eaf1;
+
+    /* Kertas: latar terang yang sedikit hangat */
+    --color-paper: #f7f5f0;
+    --color-paper-dim: #efece4;
+
+    /* Tembaga: aksen tunggal untuk CTA & penanda */
+    --color-brass-600: #b7791f;
+    --color-brass-500: #d08c27;
+    --color-brass-400: #e3a646;
+    --color-brass-100: #f8ecd6;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 5rem;
+    }
+
+    body {
+        @apply bg-paper text-ink-900 antialiased;
+        font-feature-settings: 'ss01';
+    }
+
+    ::selection {
+        @apply bg-brass-400 text-ink-950;
+    }
+}
+
+@layer components {
+    .container-page {
+        @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+    }
+
+    .eyebrow {
+        @apply inline-flex items-center gap-2 text-sm font-semibold text-brass-600;
+    }
+
+    .eyebrow::before {
+        content: '';
+        @apply h-px w-6 bg-current;
+    }
+
+    .section-title {
+        @apply text-3xl font-bold tracking-tight text-balance sm:text-4xl;
+    }
+
+    .btn,
+    .btn-primary,
+    .btn-ghost-dark,
+    .btn-dark {
+        @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brass-500;
+    }
+
+    .btn-primary {
+        @apply bg-brass-500 text-ink-950 hover:bg-brass-400;
+    }
+
+    .btn-ghost-dark {
+        @apply border border-white/20 text-white hover:bg-white/10;
+    }
+
+    .btn-dark {
+        @apply bg-ink-900 text-white hover:bg-ink-800;
+    }
+
+    .field {
+        @apply w-full rounded-lg border border-ink-100 bg-white px-4 py-3 text-sm text-ink-900 placeholder:text-ink-300 focus:border-brass-500 focus:ring-2 focus:ring-brass-500/30 focus:outline-none;
+    }
+
+    .reveal {
+        @apply translate-y-4 opacity-0 transition duration-700 ease-out;
+    }
+
+    .reveal.is-visible {
+        @apply translate-y-0 opacity-100;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .reveal {
+            @apply translate-y-0 opacity-100 transition-none;
+        }
+    }
+}
