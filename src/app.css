@@ -6,6 +6,10 @@
 @theme {
     --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
 
+    /* Warna logo */
+    --color-logo-navy: #00276a;
+    --color-logo-blue: #0567fe;
+
     /* Navy tinta: teks & latar gelap */
     --color-ink-950: #0b1424;
     --color-ink-900: #111d33;

@@ -8,7 +8,10 @@
     <meta property="og:title" content="Kebijakan Privasi · Multi Karya Digital">
     <meta property="og:description" content="Cara Multi Karya Digital mengumpulkan, menggunakan, dan melindungi data pribadi Anda.">
     <meta property="og:type" content="website">
-        <meta name="theme-color" content="#111d33">
+        <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <meta name="theme-color" content="#111d33">
         <link rel="preload" as="font" href="assets/fonts/plus-jakarta-sans-400-normal-Dhut76fR.woff2" type="font/woff2" crossorigin="anonymous" />
 <link rel="preload" as="font" href="assets/fonts/plus-jakarta-sans-500-normal-Bf-nb4oT.woff2" type="font/woff2" crossorigin="anonymous" />
 <link rel="preload" as="font" href="assets/fonts/plus-jakarta-sans-600-normal-DLTa1BUW.woff2" type="font/woff2" crossorigin="anonymous" />
@@ -112,16 +115,20 @@
 .font-plus-jakarta-sans {
   font-family: var(--font-plus-jakarta-sans);
 }
-</style>    <link rel="stylesheet" href="assets/app.css"><script src="assets/app.js" defer></script>    </head>
+</style>    <link rel="stylesheet" href="assets/app.css?v=2"><script src="assets/app.js?v=2" defer></script>    </head>
 <body>
     <a href="#konten" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded focus:bg-white focus:px-3 focus:py-2">Lewati ke konten</a>
 
     <header data-header class="sticky top-0 z-30 border-b border-ink-100/70 bg-paper/90 backdrop-blur transition-shadow">
     <div class="container-page flex h-16 items-center justify-between gap-6">
-        <a href="./" class="flex items-center gap-2.5 font-bold tracking-tight">
-            <span class="grid size-8 place-items-center rounded-md text-sm text-brass-400 bg-ink-900">M</span>
-        <span>Multi Karya Digital</span>
-    </a>
+        <a href="./" class="flex items-center gap-3" aria-label="Multi Karya Digital - beranda">
+            <img src="assets/logo-mark.svg" alt="" width="45" height="36" class="h-9 w-auto">
+            <span class="h-8 w-px bg-logo-navy" aria-hidden="true"></span>
+            <span class="flex flex-col leading-none" aria-hidden="true">
+                <span class="text-[15px] font-extrabold tracking-tight text-logo-navy">MULTI KARYA</span>
+                <span class="mt-1.5 text-[10px] font-bold tracking-[0.55em] text-logo-blue">DIGITAL</span>
+            </span>
+        </a>
 
         <nav class="hidden items-center gap-7 text-sm font-medium text-ink-700 lg:flex" aria-label="Utama">
                             <a href="./#tentang" class="transition-colors hover:text-ink-950">Tentang</a>
@@ -208,10 +215,14 @@
     <footer class="bg-ink-950 text-ink-300">
     <div class="container-page grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         <div class="lg:col-span-2">
-            <a href="./" class="flex items-center gap-2.5 font-bold tracking-tight text-white">
-            <span class="grid size-8 place-items-center rounded-md text-sm text-brass-400 bg-white/10">M</span>
-        <span>Multi Karya Digital</span>
-    </a>
+            <a href="./" class="flex items-center gap-3 text-white" aria-label="Multi Karya Digital - beranda">
+            <img src="assets/logo-mark-white.svg" alt="" width="45" height="36" class="h-9 w-auto">
+            <span class="h-8 w-px bg-white/60" aria-hidden="true"></span>
+            <span class="flex flex-col leading-none" aria-hidden="true">
+                <span class="text-[15px] font-extrabold tracking-tight">MULTI KARYA</span>
+                <span class="mt-1.5 text-[10px] font-bold tracking-[0.55em] text-ink-300">DIGITAL</span>
+            </span>
+        </a>
             <p class="mt-4 max-w-sm text-sm leading-relaxed">Mitra digital untuk bisnis yang ingin tumbuh dengan rapi.</p>
             <p class="mt-4 max-w-sm text-sm leading-relaxed">Jl. Contoh Raya No. 12, Kota Contoh, Jawa Barat 40100</p>
         </div>
