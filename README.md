@@ -19,8 +19,8 @@ Buka `index.html` dengan editor teks, cari teks yang ingin diganti, simpan, lalu
 
 Yang perlu diganti dengan data asli:
 
-- **Nomor WhatsApp:** `6285775056528` (format `62…`, tanpa `+` dan spasi). Untuk mengganti, cari angka itu dan ganti semuanya.
-- **Telepon, email, alamat:** sudah memakai data resmi dari NIB (`+62 857-7505-6528`, `cvmultikaryakencana@gmail.com`, Kp. Gabus I, Desa Kedung, Kab. Tangerang).
+- **Nomor WhatsApp:** `6283829886861` (utama, dipakai di semua tombol) dan `6285545273945` (nomor kedua di Kontak dan footer) (format `62…`, tanpa `+` dan spasi). Untuk mengganti, cari angka itu dan ganti semuanya.
+- **Telepon, email, alamat:** sudah memakai data resmi dari NIB (`cvmultikaryakencana@gmail.com`, Kp. Gabus I, Desa Kedung, Kab. Tangerang).
 - **Legalitas:** SK Kemenkumham, NIB, dan NPWP sudah berisi data asli CV Multi Karya Kencana. Ubah di kartu legalitas pada bagian Tentang jika ada perubahan.
 - **Peta:** URL Google Maps di bagian Kontak mencari `Desa Kedung, Gunung Kaler`. Ganti dengan alamat yang lebih tepat jika perlu (spasi ditulis `%20`).
 - **Klien, testimoni, portofolio:** masih contoh. Ganti dengan data asli, atau hapus bagiannya.
