@@ -37,61 +37,51 @@ if ('IntersectionObserver' in window) {
     document.querySelectorAll('.reveal').forEach((el) => el.classList.add('is-visible'));
 }
 
-// Kalkulator harga
-const calc = document.querySelector('[data-calculator]');
+// Kuis "Cari paket yang pas"
+const quiz = document.querySelector('[data-quiz]');
 
-if (calc) {
-    const data = JSON.parse(calc.dataset.pricing);
+if (quiz) {
+    const data = JSON.parse(quiz.dataset.quiz);
     const rupiah = (n) => 'Rp' + Math.round(n).toLocaleString('id-ID');
-    const out = (key) => calc.querySelector(`[data-out="${key}"]`);
-    const featureInputs = [...calc.querySelectorAll('input[name="calc_feature"]')];
-    const serverInputs = [...calc.querySelectorAll('input[name="calc_server"]')];
+    const out = (key) => quiz.querySelector(`[data-out="${key}"]`);
+    const pick = (name) => quiz.querySelector(`input[name="${name}"]:checked`)?.value;
     let summary = '';
 
     const update = () => {
-        const features = featureInputs.filter((i) => i.checked).map((i) => i.value);
-        const serverName = serverInputs.find((i) => i.checked)?.value;
-        const server = data.servers.find((s) => s.name === serverName) ?? { name: '-', price: 0 };
-        const featureTotal = features.length * data.featurePrice;
-        const serverPrice = Number(server.price) || 0;
-        const total = featureTotal + serverPrice;
+        const pkg = data.packages[Number(pick('q_goal') ?? 1)];
+        const rawat = data.rawat[Number(pick('q_change') ?? 0)];
+        const site = pick('q_site') || '-';
+        const from = pkg.custom ? 'mulai ' : '';
+        const firstYear = pkg.price + rawat.price * 12;
 
-        out('featuresLabel').textContent = `${features.length} fitur × ${rupiah(data.featurePrice)}`;
-        out('features').textContent = rupiah(featureTotal);
-        out('serverLabel').textContent = serverPrice ? `${server.name} (1 tahun)` : server.name;
-        out('server').textContent = rupiah(serverPrice);
-        out('renewal').textContent = serverPrice ? `${rupiah(serverPrice)}/tahun` : 'Rp0';
-        out('total').textContent = rupiah(total);
+        out('pkg').textContent = pkg.name;
+        out('pkgWho').textContent = `Untuk ${pkg.who.toLowerCase()}`;
+        out('pkgPrice').textContent = from + rupiah(pkg.price);
+        out('rawatName').textContent = rawat.name;
+        out('rawatPrice').textContent = `${rupiah(rawat.price)}/bulan`;
+        out('total').textContent = from + rupiah(firstYear);
 
         summary = [
-            'Estimasi dari kalkulator website:',
-            `Fitur (${features.length}): ${features.join(', ') || '-'}`,
-            `Server: ${server.name}${serverPrice ? ` (${rupiah(serverPrice)}/tahun)` : ''}`,
-            `Estimasi tahun pertama: ${rupiah(total)}`,
+            `Paket: ${pkg.name} (${from}${rupiah(pkg.price)})`,
+            `Paket Rawat: ${rawat.name} (${rupiah(rawat.price)}/bulan)`,
+            `Website saat ini: ${site}`,
+            `Perkiraan tahun pertama: ${from}${rupiah(firstYear)}`,
         ].join('\n');
 
         const link = out('waLink');
         const base = link.href.split('?')[0];
-        link.href = `${base}?text=${encodeURIComponent(`Halo ${data.company}, saya ingin konsultasi.\n\n${summary}`)}`;
+        link.href = `${base}?text=${encodeURIComponent(`Halo ${data.company}, saya ingin minta penawaran tertulis.\n\n${summary}`)}`;
     };
 
-    calc.addEventListener('change', update);
+    quiz.addEventListener('change', update);
     update();
 
-    // "Sesuaikan paket ini": isi kalkulator sesuai paket
-    document.querySelectorAll('[data-pick-package]').forEach((button) =>
-        button.addEventListener('click', () => {
-            const pkg = data.packages[Number(button.dataset.pickPackage)];
-            if (!pkg) return;
-            featureInputs.forEach((i) => (i.checked = pkg.features.includes(i.value)));
-            serverInputs.forEach((i) => (i.checked = i.value === pkg.server));
-            update();
-        }),
-    );
-
     // "Kirim lewat form": salin ringkasan ke form kontak
-    calc.querySelector('[data-send-form]')?.addEventListener('click', () => {
+    quiz.querySelector('[data-send-form]')?.addEventListener('click', () => {
         const message = document.querySelector('#message');
+        const service = document.querySelector('#service');
+        const pkg = data.packages[Number(pick('q_goal') ?? 1)];
+        if (service) service.value = pkg.name;
         if (message) {
             message.value = summary + '\n\nCatatan tambahan: ';
             setTimeout(() => message.focus({ preventScroll: true }), 400);

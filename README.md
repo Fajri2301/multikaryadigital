@@ -6,10 +6,10 @@ Website company profile **Multi Karya Digital (CV Multi Karya Kencana)**. Situs 
 
 | File | Isi |
 |---|---|
-| `index.html` | Halaman utama: profil, layanan, paket & harga (kalkulator), portofolio, testimoni, FAQ, kontak |
+| `index.html` | Halaman utama: profil, layanan, paket & harga (kuis "Cari paket yang pas"), portofolio, testimoni, FAQ, kontak |
 | `kebijakan-privasi.html` | Halaman Kebijakan Privasi |
 | `assets/app.css` | CSS hasil build Tailwind (jangan diedit langsung) |
-| `assets/app.js` | Menu mobile, animasi, kalkulator harga, dan form kontak via WhatsApp |
+| `assets/app.js` | Menu mobile, animasi, kuis rekomendasi paket, dan form kontak via WhatsApp |
 | `assets/fonts/` | Font Plus Jakarta Sans, disimpan sendiri tanpa CDN |
 | `src/app.css` | Sumber CSS: warna, font, dan komponen |
 
@@ -31,10 +31,10 @@ Yang perlu diganti dengan data asli:
 
 **Gambar di huruf O ("GO ONLINE"):** `images/o-ketik.webp` dan `images/o-kursor.webp`. Gunakan gambar persegi (sekitar 360×360), nanti otomatis dipotong bulat.
 
-**Harga paket dan kalkulator** ada di dua tempat, dan keduanya harus diubah bersamaan:
+**Harga paket** ada di dua tempat, dan keduanya harus diubah bersamaan:
 
-1. Teks harga di kartu paket (cari `Rp2.300.000` dan seterusnya).
-2. Data kalkulator di atribut `data-pricing="…"` pada elemen `id="hitung"`.
+1. Teks di kartu paket, Paket Rawat, dan fitur tambahan (cari `Rp3.500.000` dan seterusnya).
+2. Data kuis di atribut `data-quiz="…"` pada elemen `id="cari-paket"` (harga paket dan Paket Rawat dalam rupiah, tanpa titik).
 
 ## Kalau menambah class Tailwind baru
 
