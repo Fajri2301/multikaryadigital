@@ -21,7 +21,7 @@ Yang perlu diganti dengan data asli:
 
 - **Nomor WhatsApp:** cari `6281234567890` dan ganti semuanya dengan nomor Anda (format `62…`, tanpa `+` dan spasi).
 - **Telepon, email, alamat:** cari `+62 812-3456-7890`, `halo@multikaryadigital.co.id`, dan `Jl. Contoh Raya`.
-- **Legalitas:** cari `1234567890123` (NIB), `01.234.567.8-901.000` (NPWP), yang ada di kartu Surat Keterangan Terdaftar pada bagian Tentang.
+- **Legalitas:** SK Kemenkumham, NIB, dan NPWP sudah berisi data asli CV Multi Karya Kencana. Ubah di kartu legalitas pada bagian Tentang jika ada perubahan.
 - **Peta:** cari `Monumen%20Nasional` di URL Google Maps, ganti dengan alamat kantor (spasi ditulis `%20`).
 - **Klien, testimoni, portofolio:** masih contoh. Ganti dengan data asli, atau hapus bagiannya.
 - **Gambar portofolio:** simpan di folder `images/`, lalu ganti blok kerangka di bagian portofolio dengan
