@@ -20,9 +20,9 @@ Buka `index.html` dengan editor teks, cari teks yang ingin diganti, simpan, lalu
 Yang perlu diganti dengan data asli:
 
 - **Nomor WhatsApp:** `6283829886861` (utama, dipakai di semua tombol) dan `6285545273945` (nomor kedua di Kontak dan footer) (format `62…`, tanpa `+` dan spasi). Untuk mengganti, cari angka itu dan ganti semuanya.
-- **Telepon, email, alamat:** sudah memakai data resmi dari NIB (`cvmultikaryakencana@gmail.com`, Kp. Gabus I, Desa Kedung, Kab. Tangerang).
+- **Telepon dan email:** sudah memakai data resmi dari NIB (`cvmultikaryakencana@gmail.com`). Alamat kantor: Jl. Kampus STAN No. 77, Jurang Mangu Timur, Pondok Aren, Tangerang Selatan.
 - **Legalitas:** SK Kemenkumham, NIB, dan NPWP sudah berisi data asli CV Multi Karya Kencana. Ubah di kartu legalitas pada bagian Tentang jika ada perubahan.
-- **Peta:** URL Google Maps di bagian Kontak mencari `Desa Kedung, Gunung Kaler`. Ganti dengan alamat yang lebih tepat jika perlu (spasi ditulis `%20`).
+- **Peta:** URL Google Maps di bagian Kontak mencari `Jl. Kampus STAN No. 77, Jurang Mangu Timur`. Ganti dengan alamat yang lebih tepat jika perlu (spasi ditulis `%20`).
 - **Klien:** baris "Dipercaya oleh" di hero berisi klien asli. Bagian testimoni dihapus sampai ada kutipan asli dari klien.
 - **Portofolio:** berisi proyek asli (Creathink Fest Preneur, Desa Sukasari, Zanki Dausat Flower, Informia, Desa Cibetok, dan arsip PMII Komfuspertum). Untuk menambah proyek, salin satu kartu `<article>` di bagian portofolio, lalu simpan screenshot-nya di `images/`.
 
