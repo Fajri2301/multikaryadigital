@@ -1,6 +1,6 @@
 # Multi Karya Digital
 
-Website company profile **Multi Karya Digital (CV Karya Multimedia)**. Situs ini statis (HTML, CSS, dan JS saja) dan di-hosting di GitHub Pages.
+Website company profile **Multi Karya Digital (CV Multi Karya Kencana)**. Situs ini statis (HTML, CSS, dan JS saja) dan di-hosting di GitHub Pages.
 
 ## Isi folder
 
@@ -21,7 +21,7 @@ Yang perlu diganti dengan data asli:
 
 - **Nomor WhatsApp:** cari `6281234567890` dan ganti semuanya dengan nomor Anda (format `62…`, tanpa `+` dan spasi).
 - **Telepon, email, alamat:** cari `+62 812-3456-7890`, `halo@multikaryadigital.co.id`, dan `Jl. Contoh Raya`.
-- **Legalitas:** cari `1234567890123` (NIB), `01.234.567.8-901.000` (NPWP), dan `No. 12, 2016` (akta).
+- **Legalitas:** cari `1234567890123` (NIB), `01.234.567.8-901.000` (NPWP), yang ada di kartu Surat Keterangan Terdaftar pada bagian Tentang.
 - **Peta:** cari `Monumen%20Nasional` di URL Google Maps, ganti dengan alamat kantor (spasi ditulis `%20`).
 - **Klien, testimoni, portofolio:** masih contoh. Ganti dengan data asli, atau hapus bagiannya.
 - **Gambar portofolio:** simpan di folder `images/`, lalu ganti blok kerangka di bagian portofolio dengan

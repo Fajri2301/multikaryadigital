@@ -131,7 +131,7 @@
     }
 
     .hero-band {
-        @apply absolute bottom-0 left-1/2 h-[42%] w-screen -translate-x-1/2 bg-ink-950;
+        @apply absolute bottom-0 left-1/2 h-[38%] w-screen -translate-x-1/2 bg-ink-950;
     }
 
     /* ---------- Pita berjalan ---------- */
