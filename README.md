@@ -24,7 +24,7 @@ Yang perlu diganti dengan data asli:
 - **Legalitas:** SK Kemenkumham, NIB, dan NPWP sudah berisi data asli CV Multi Karya Kencana. Ubah di kartu legalitas pada bagian Tentang jika ada perubahan.
 - **Peta:** URL Google Maps di bagian Kontak mencari `Desa Kedung, Gunung Kaler`. Ganti dengan alamat yang lebih tepat jika perlu (spasi ditulis `%20`).
 - **Klien:** baris "Dipercaya oleh" di hero berisi klien asli. Bagian testimoni dihapus sampai ada kutipan asli dari klien.
-- **Portofolio:** berisi proyek asli (Creathink Fest Preneur, Desa Sukasari, Zanki Dausat Flower, Informia). Untuk menambah proyek, salin satu kartu `<article>` di bagian portofolio, lalu simpan screenshot-nya di `images/`.
+- **Portofolio:** berisi proyek asli (Creathink Fest Preneur, Desa Sukasari, Zanki Dausat Flower, Informia, Desa Cibetok). Untuk menambah proyek, salin satu kartu `<article>` di bagian portofolio, lalu simpan screenshot-nya di `images/`.
 
 **Ilustrasi hero:** `images/hero.webp` (latar transparan, potret). Untuk menggantinya, timpa file itu dengan gambar baru berukuran sama, atau ubah `src`, `width`, dan `height` pada `<img>` di bagian hero `index.html`.
 
