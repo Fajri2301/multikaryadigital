@@ -19,10 +19,10 @@ Buka `index.html` dengan editor teks, cari teks yang ingin diganti, simpan, lalu
 
 Yang perlu diganti dengan data asli:
 
-- **Nomor WhatsApp:** cari `6281234567890` dan ganti semuanya dengan nomor Anda (format `62…`, tanpa `+` dan spasi).
-- **Telepon, email, alamat:** cari `+62 812-3456-7890`, `halo@multikaryadigital.co.id`, dan `Jl. Contoh Raya`.
+- **Nomor WhatsApp:** `6285775056528` (format `62…`, tanpa `+` dan spasi). Untuk mengganti, cari angka itu dan ganti semuanya.
+- **Telepon, email, alamat:** sudah memakai data resmi dari NIB (`+62 857-7505-6528`, `cvmultikaryakencana@gmail.com`, Kp. Gabus I, Desa Kedung, Kab. Tangerang).
 - **Legalitas:** SK Kemenkumham, NIB, dan NPWP sudah berisi data asli CV Multi Karya Kencana. Ubah di kartu legalitas pada bagian Tentang jika ada perubahan.
-- **Peta:** cari `Monumen%20Nasional` di URL Google Maps, ganti dengan alamat kantor (spasi ditulis `%20`).
+- **Peta:** URL Google Maps di bagian Kontak mencari `Desa Kedung, Gunung Kaler`. Ganti dengan alamat yang lebih tepat jika perlu (spasi ditulis `%20`).
 - **Klien, testimoni, portofolio:** masih contoh. Ganti dengan data asli, atau hapus bagiannya.
 - **Gambar portofolio:** simpan di folder `images/`, lalu ganti blok kerangka di bagian portofolio dengan
   `<img src="images/nama-file.jpg" alt="..." class="size-full object-cover">`.
