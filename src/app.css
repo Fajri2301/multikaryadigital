@@ -19,15 +19,15 @@
     --color-ink-300: #a9b4c7;
     --color-ink-100: #e6eaf1;
 
-    /* Kertas: latar terang yang sedikit hangat */
-    --color-paper: #f7f5f0;
-    --color-paper-dim: #efece4;
+    /* Kertas: latar terang yang sedikit sejuk */
+    --color-paper: #f5f7fb;
+    --color-paper-dim: #eaeef5;
 
-    /* Tembaga: aksen tunggal untuk CTA & penanda */
-    --color-brass-600: #b7791f;
-    --color-brass-500: #d08c27;
-    --color-brass-400: #e3a646;
-    --color-brass-100: #f8ecd6;
+    /* Biru logo: aksen tunggal untuk CTA & penanda */
+    --color-accent-600: #0453cf; /* teks di latar terang */
+    --color-accent-500: #0567fe; /* biru logo: tombol utama */
+    --color-accent-400: #5b9bff; /* teks di latar gelap */
+    --color-accent-100: #e2edff;
 }
 
 @layer base {
@@ -42,7 +42,7 @@
     }
 
     ::selection {
-        @apply bg-brass-400 text-ink-950;
+        @apply bg-accent-400 text-ink-950;
     }
 }
 
@@ -52,7 +52,7 @@
     }
 
     .eyebrow {
-        @apply inline-flex items-center gap-2 text-sm font-semibold text-brass-600;
+        @apply inline-flex items-center gap-2 text-sm font-semibold text-accent-600;
     }
 
     .eyebrow::before {
@@ -68,11 +68,11 @@
     .btn-primary,
     .btn-ghost-dark,
     .btn-dark {
-        @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brass-500;
+        @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-500;
     }
 
     .btn-primary {
-        @apply bg-brass-500 text-ink-950 hover:bg-brass-400;
+        @apply bg-accent-500 text-white hover:bg-accent-600;
     }
 
     .btn-ghost-dark {
@@ -84,7 +84,7 @@
     }
 
     .field {
-        @apply w-full rounded-lg border border-ink-100 bg-white px-4 py-3 text-sm text-ink-900 placeholder:text-ink-300 focus:border-brass-500 focus:ring-2 focus:ring-brass-500/30 focus:outline-none;
+        @apply w-full rounded-lg border border-ink-100 bg-white px-4 py-3 text-sm text-ink-900 placeholder:text-ink-300 focus:border-accent-500 focus:ring-2 focus:ring-accent-500/30 focus:outline-none;
     }
 
     .reveal {
