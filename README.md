@@ -27,12 +27,9 @@ Yang perlu diganti dengan data asli:
 - **Gambar portofolio:** simpan di folder `images/`, lalu ganti blok kerangka di bagian portofolio dengan
   `<img src="images/nama-file.jpg" alt="..." class="size-full object-cover">`.
 
-**Ilustrasi hero:** saat ini memakai gambar sementara `images/hero.svg`. Setelah punya gambar dari ChatGPT:
+**Ilustrasi hero:** `images/hero.webp` (latar transparan, potret). Untuk menggantinya, timpa file itu dengan gambar baru berukuran sama, atau ubah `src`, `width`, dan `height` pada `<img>` di bagian hero `index.html`.
 
-1. Simpan sebagai `images/hero.png` (PNG dengan latar transparan, potret, sekitar 1024×1280).
-2. Di `index.html`, cari `images/hero.svg` lalu ganti menjadi `images/hero.png`.
-
-**Gambar di huruf O ("GO ONLINE"):** setiap O berisi ikon. Untuk memakai foto, ganti `<svg …>…</svg>` di dalam `<span class="hero-o …">` dengan `<img src="images/o-1.jpg" alt="">`. Gunakan gambar persegi, nanti otomatis dipotong bulat.
+**Gambar di huruf O ("GO ONLINE"):** `images/o-ketik.webp` dan `images/o-kursor.webp`. Gunakan gambar persegi (sekitar 360×360), nanti otomatis dipotong bulat.
 
 **Harga paket dan kalkulator** ada di dua tempat, dan keduanya harus diubah bersamaan:
 
