@@ -19,9 +19,13 @@
     --color-ink-300: #a9b4c7;
     --color-ink-100: #e6eaf1;
 
-    /* Kertas: latar terang yang sedikit sejuk */
-    --color-paper: #f5f7fb;
-    --color-paper-dim: #eaeef5;
+    /* Kertas: latar terang */
+    --color-paper: #ffffff;
+    --color-paper-dim: #f2f4f8;
+
+    /* Kuning: sorotan berani (pita, tombol kapsul, badge) */
+    --color-sun-400: #ffd60a;
+    --color-sun-300: #ffe55c;
 
     /* Biru logo: aksen tunggal untuk CTA & penanda */
     --color-accent-600: #0453cf; /* teks di latar terang */
@@ -52,23 +56,23 @@
     }
 
     .eyebrow {
-        @apply inline-flex items-center gap-2 text-sm font-semibold text-accent-600;
+        @apply inline-flex items-center gap-2 rounded-full border border-current/25 px-3 py-1 text-xs font-bold tracking-wider text-accent-600 uppercase;
     }
 
     .eyebrow::before {
         content: '';
-        @apply h-px w-6 bg-current;
+        @apply size-1.5 rounded-full bg-current;
     }
 
     .section-title {
-        @apply text-3xl font-bold tracking-tight text-balance sm:text-4xl;
+        @apply text-3xl leading-[0.98] font-extrabold tracking-tight text-balance uppercase sm:text-[2.75rem];
     }
 
     .btn,
     .btn-primary,
     .btn-ghost-dark,
     .btn-dark {
-        @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-500;
+        @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-500;
     }
 
     .btn-primary {
@@ -81,6 +85,87 @@
 
     .btn-dark {
         @apply bg-ink-900 text-white hover:bg-ink-800;
+    }
+
+    /* ---------- Hero ---------- */
+    .hero-title {
+        font-size: clamp(3.3rem, 15.5vw, 11.5rem);
+        @apply leading-[0.84] font-extrabold tracking-[-0.055em] text-ink-950 uppercase;
+    }
+
+    .hero-o {
+        @apply relative mx-[0.02em] inline-block size-[0.73em] overflow-hidden rounded-full align-baseline;
+    }
+
+    .hero-o > svg,
+    .hero-o > img {
+        @apply absolute inset-0 m-auto;
+    }
+
+    .hero-o > svg {
+        @apply size-[52%];
+    }
+
+    .hero-o > img {
+        @apply size-full object-cover;
+    }
+
+    .hero-sub {
+        font-size: clamp(1.6rem, 5.4vw, 3.6rem);
+        @apply leading-none font-extrabold tracking-[-0.04em] text-ink-950 uppercase;
+    }
+
+    .cta-pill {
+        @apply inline-flex items-center gap-3 rounded-full bg-sun-400 p-1.5 pr-6 text-sm font-extrabold text-ink-950 shadow-[0_6px_0_var(--color-ink-950)] transition hover:-translate-y-0.5 hover:bg-sun-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink-950 active:translate-y-1 active:shadow-none;
+    }
+
+    .cta-pill-icon {
+        @apply grid size-10 place-items-center rounded-full bg-ink-950 text-white;
+    }
+
+    /* Pita hitam di belakang ilustrasi, membentang selebar layar */
+    .hero-band {
+        @apply absolute bottom-0 left-1/2 h-[42%] w-screen -translate-x-1/2 bg-ink-950;
+    }
+
+    /* ---------- Pita berjalan ---------- */
+    .ribbon {
+        @apply absolute -left-[10%] w-[120%] overflow-hidden border-y-2 border-ink-950 py-2.5 text-sm font-extrabold tracking-wide whitespace-nowrap uppercase sm:text-base;
+    }
+
+    .ribbon-sun {
+        @apply bg-sun-400 text-ink-950;
+    }
+
+    .ribbon-blue {
+        @apply bg-accent-500 text-white;
+    }
+
+    .ribbon-track {
+        @apply flex w-max;
+        animation: ribbon 38s linear infinite;
+    }
+
+    .ribbon-track > span {
+        @apply pr-6;
+    }
+
+    .ribbon-track > span::after {
+        content: '';
+    }
+
+    .ribbon-reverse {
+        animation-direction: reverse;
+    }
+
+    .ribbon-static {
+        @apply relative left-auto w-auto;
+    }
+
+    @keyframes ribbon {
+        to {
+            transform: translateX(-50%);
+        }
     }
 
     .field {
@@ -98,6 +183,10 @@
     @media (prefers-reduced-motion: reduce) {
         .reveal {
             @apply translate-y-0 opacity-100 transition-none;
+        }
+
+        .ribbon-track {
+            animation: none;
         }
     }
 }
