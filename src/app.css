@@ -186,21 +186,6 @@
         @apply translate-y-0 opacity-100;
     }
 
-    /* Lelehan cat di tepi atas section (dunia maskot) */
-    .drips {
-        @apply pointer-events-none absolute inset-x-0 top-0 h-32 bg-repeat-x;
-        background-size: 960px 128px;
-    }
-
-    .drips-blue {
-        background-image: url('../images/drip-blue.svg');
-    }
-
-    .drips-sun {
-        background-image: url('../images/drip-sun.svg');
-        background-position: 300px 0;
-    }
-
     @media (prefers-reduced-motion: reduce) {
         .reveal {
             @apply translate-y-0 opacity-100 transition-none;
