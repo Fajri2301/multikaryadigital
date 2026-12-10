@@ -95,62 +95,22 @@
     }
 
     /* Huruf GO ONLINE tersiram cat: lelehan dipotong mengikuti bentuk huruf */
-    /* Cat disiram dari atas, dipotong mengikuti bentuk tombol/kartu */
-    .paint-top,
-    .btn-primary,
-    .btn-dark,
-    .cta-pill {
-        position: relative;
-        isolation: isolate;
-        overflow: hidden;
+    /* Ikon 3D di tombol dan benda 3D di pojok kartu */
+    .btn-icon {
+        @apply -my-1.5 size-7 shrink-0 transition-transform duration-300 motion-reduce:transition-none;
     }
 
-    .paint-top::before,
-    .btn-primary::before,
-    .btn-dark::before,
-    .cta-pill::before {
-        content: '';
-        position: absolute;
-        inset-inline: 0;
-        top: 0;
-        z-index: -1;
-        height: var(--drip-h, 4rem);
-        background: var(--drip) repeat-x var(--drip-x, 0) 0 / auto 100%;
-        pointer-events: none;
+    :is(.btn-primary, .btn-dark, .cta-pill):hover .btn-icon {
+        transform: translate(2px, -2px) rotate(-8deg) scale(1.08);
     }
 
-    .paint-blue,
-    .btn-dark,
-    .cta-pill {
-        --drip: url('../images/lelehan-biru.webp');
+    .card-obj {
+        @apply pointer-events-none absolute -top-14 -right-1 z-10 w-24 rotate-6 drop-shadow-[0_10px_12px_rgb(11_20_36/0.25)] transition-transform duration-500 motion-reduce:transition-none sm:-right-5;
     }
 
-    .paint-sun,
-    .btn-primary {
-        --drip: url('../images/lelehan-kuning.webp');
-    }
-
-    .btn-primary,
-    .btn-dark,
-    .cta-pill {
-        --drip-h: 100%;
-    }
-
-    .btn-primary::before,
-    .btn-dark::before,
-    .cta-pill::before {
-        background-size: auto 2.1rem;
-        background-position: var(--drip-x, 0) -0.25rem;
-    }
-
-    .btn-primary,
-    .btn-dark {
-        --drip-x: -40px;
-        text-shadow: 0 1px 2px rgb(0 0 0 / 0.45);
-    }
-
-    .cta-pill {
-        --drip-x: -120px;
+    .group:hover > .card-obj,
+    article:hover > .card-obj {
+        transform: rotate(-4deg) translateY(-4px);
     }
 
     .hero-paint {

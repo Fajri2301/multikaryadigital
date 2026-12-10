@@ -32,6 +32,8 @@ Yang perlu diganti dengan data asli:
 
 **Ikon Layanan:** `images/ikon-*.webp` (256×256, transparan), satu per kartu layanan. **Banner ajakan** sebelum FAQ memakai `images/meja-kerja.webp` (desktop, latar penuh) dan `images/meja-kerja-hp.webp` (HP, di bawah teks). **Lelehan cat** di tepi atas Layanan dan Kontak: `images/lelehan-biru.webp` dan `images/lelehan-kuning.webp` (diulang mendatar).
 
+**Benda 3D kartu dan ikon tombol:** `images/kartu-*.webp` (piala, magnet, kasir, perisai, lampu, pesawat) menempel di pojok kartu harga, kuis, dan form. `images/tombol-*.webp` (panah, chat, pesawat, roket) adalah ikon di dalam tombol.
+
 **Gambar di huruf O ("GO ONLINE"):** `images/o-ketik.webp` dan `images/o-kursor.webp`. Gunakan gambar persegi (sekitar 360×360), nanti otomatis dipotong bulat.
 
 **Harga paket** ada di dua tempat, dan keduanya harus diubah bersamaan:
