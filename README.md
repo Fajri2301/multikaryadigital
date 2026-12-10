@@ -30,6 +30,8 @@ Yang perlu diganti dengan data asli:
 
 **Maskot dan stiker:** karakter berkepala monitor muncul di Harga (`images/maskot-harga.webp`, mengintip di atas kuis), FAQ (`maskot-faq.webp`), dan Kontak (`maskot-kontak.webp`, di belakang form). Stiker `stiker-kursor`, `stiker-mug` (pita kuning), `stiker-tombol` (Layanan), dan `stiker-kurung` (Portofolio). Semua berlatar transparan. Untuk mengganti, timpa file dengan gambar transparan berproporsi mirip.
 
+**Ikon Layanan:** `images/ikon-*.webp` (256×256, transparan), satu per kartu layanan. **Banner ajakan** sebelum FAQ memakai `images/meja-kerja.webp` (desktop, latar penuh) dan `images/meja-kerja-hp.webp` (HP, di bawah teks). **Lelehan cat** di atas Layanan dan Kontak adalah `images/drip-blue.svg` dan `images/drip-sun.svg`.
+
 **Gambar di huruf O ("GO ONLINE"):** `images/o-ketik.webp` dan `images/o-kursor.webp`. Gunakan gambar persegi (sekitar 360×360), nanti otomatis dipotong bulat.
 
 **Harga paket** ada di dua tempat, dan keduanya harus diubah bersamaan:
