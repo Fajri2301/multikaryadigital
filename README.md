@@ -28,6 +28,8 @@ Yang perlu diganti dengan data asli:
 
 **Ilustrasi hero:** `images/hero.webp` (latar transparan, potret). Untuk menggantinya, timpa file itu dengan gambar baru berukuran sama, atau ubah `src`, `width`, dan `height` pada `<img>` di bagian hero `index.html`.
 
+**Maskot dan stiker:** karakter berkepala monitor muncul di Harga (`images/maskot-harga.webp`, mengintip di atas kuis), FAQ (`maskot-faq.webp`), dan Kontak (`maskot-kontak.webp`, di belakang form). Stiker `stiker-kursor`, `stiker-mug` (pita kuning), `stiker-tombol` (Layanan), dan `stiker-kurung` (Portofolio). Semua berlatar transparan. Untuk mengganti, timpa file dengan gambar transparan berproporsi mirip.
+
 **Gambar di huruf O ("GO ONLINE"):** `images/o-ketik.webp` dan `images/o-kursor.webp`. Gunakan gambar persegi (sekitar 360×360), nanti otomatis dipotong bulat.
 
 **Harga paket** ada di dua tempat, dan keduanya harus diubah bersamaan:
