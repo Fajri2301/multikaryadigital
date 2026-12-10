@@ -94,6 +94,28 @@
         @apply leading-[0.84] font-extrabold tracking-[-0.055em] text-ink-950 uppercase;
     }
 
+    /* Huruf GO ONLINE tersiram cat: lelehan dipotong mengikuti bentuk huruf */
+    .hero-paint {
+        --paint: none;
+        --paint-x: 0;
+        background-image: var(--paint), linear-gradient(var(--color-ink-950), var(--color-ink-950));
+        background-repeat: repeat-x, no-repeat;
+        background-size: auto 0.95em, 100% 100%;
+        background-position: var(--paint-x) 0.2em, 0 0;
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+
+    .hero-paint-blue {
+        --paint: url('../images/lelehan-biru.webp');
+    }
+
+    .hero-paint-sun {
+        --paint: url('../images/lelehan-kuning.webp');
+        --paint-x: -0.9em;
+    }
+
     .hero-o {
         @apply relative mx-[0.02em] inline-block size-[0.73em] overflow-hidden rounded-full align-baseline;
     }
